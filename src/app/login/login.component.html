@@ -1,0 +1,22 @@
+<div class="container">
+  <div class="card">
+    <h2>Login</h2>
+    <p class="sub">Enter your credentials to continue</p>
+
+    <form #loginForm="ngForm" (ngSubmit)="login(loginForm.value)">
+
+      <div class="field">
+        <label>Email</label>
+        <input type="email" name="email" ngModel placeholder="you@example.com">
+      </div>
+
+      <div class="field">
+        <label>Password</label>
+        <input type="password" name="password" ngModel placeholder="Enter password">
+      </div>
+
+      <button type="submit">Login</button>
+
+    </form>
+  </div>
+</div>

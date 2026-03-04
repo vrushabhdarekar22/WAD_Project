@@ -1,0 +1,27 @@
+<div class="container">
+  <div class="card">
+    <h2>Register</h2>
+    <p class="sub">Create your account to get started</p>
+
+    <form #registerForm="ngForm" (ngSubmit)="register(registerForm.value)">
+
+      <div class="field">
+        <label>Name</label>
+        <input type="text" name="name" ngModel placeholder="Enter your name">
+      </div>
+
+      <div class="field">
+        <label>Email</label>
+        <input type="email" name="email" ngModel placeholder="you@example.com">
+      </div>
+
+      <div class="field">
+        <label>Password</label>
+        <input type="password" name="password" ngModel placeholder="Enter password">
+      </div>
+
+      <button type="submit">Register</button>
+
+    </form>
+  </div>
+</div>

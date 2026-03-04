@@ -1,0 +1,25 @@
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="profile.component.css">
+
+<div class="container">
+  <div class="card">
+
+    <div class="avatar">{{ user.name?.charAt(0).toUpperCase() }}</div>
+
+    <h2>User Profile</h2>
+    <p class="sub">Your account details</p>
+
+    <div class="field">
+      <label>Name</label>
+      <p>{{ user.name }}</p>
+    </div>
+
+    <div class="field">
+      <label>Email</label>
+      <p>{{ user.email }}</p>
+    </div>
+
+    <button (click)="logout()">Logout</button>
+
+  </div>
+</div>
